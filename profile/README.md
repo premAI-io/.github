@@ -54,7 +54,7 @@ Every interaction generates a hardware‑signed proof you can audit. Trust, but 
   <a href="https://blog.premai.io">Blog</a> ·
   <a href="https://x.com/premai_io">X</a> ·
   <a href="https://linkedin.com/company/premai">LinkedIn</a> ·
-  <a href="mailto:hello@premai.io">e-mail</a>
+  <a href="mailto:support@premai.io">e-mail</a>
 </p>
 
 <p align="center">
